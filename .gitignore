@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+dataset/
+runs/
+*.pt
+*.pth
+*.mat
+*.pending
+*.jsonl
