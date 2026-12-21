@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 742 198" width="742" height="198" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>GridGT</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#82e7ff"/><stop offset=".53" stop-color="#56bafa"/><stop offset="1" stop-color="#6488f8"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff485"/><stop offset=".54" stop-color="#ffca48"/><stop offset="1" stop-color="#ff9751"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".3" y2="1">
+      <stop stop-color="#a9ffdd"/><stop offset="1" stop-color="#37d3cb"/>
+    </linearGradient>
+    <path id="g" d="M276 63 C258 41 205 46 205 98 C205 149 263 157 278 127 V102 H249"/>
+    <g id="grid">
+      <use xlink:href="#g"/>
+      <path d="M323 91 V144 M323 108 Q329 85 355 86 M393 89 V144 M393 49 v1 M496 50 V144 M496 114 C496 71 432 71 432 114 C432 157 496 157 496 114"/>
+    </g>
+    <g id="gt">
+      <use xlink:href="#g" x="341"/>
+      <path d="M678 54 V144 M650 54 H706"/>
+    </g>
+    <g id="title"><use xlink:href="#grid"/><use xlink:href="#gt"/></g>
+    <path id="web" d="M43 62 96 32 153 65 153 129 96 162 43 131Z M43 62 153 129 M43 131 153 65 M96 32 96 162"/>
+    <path id="bolt" d="M96 25 56 100 Q51 109 61 109 H92 L76 165 Q74 174 82 167 L144 86 Q151 77 141 77 H107 L134 27 Q138 20 128 20 H105 Q99 20 96 25Z"/>
+    <path id="nodes" d="M43 62h.1 M153 65h.1 M43 131h.1 M153 129h.1"/>
+  </defs>
+  <g stroke="#17294a" transform="translate(0,2.5)">
+    <use xlink:href="#title" stroke-width="62"/>
+    <use xlink:href="#web" stroke-width="46"/><use xlink:href="#nodes" stroke-width="64"/>
+    <use xlink:href="#bolt" stroke-width="36"/>
+  </g>
+  <g stroke="#fff">
+    <use xlink:href="#title" stroke-width="54"/>
+    <use xlink:href="#web" stroke-width="38"/><use xlink:href="#nodes" stroke-width="56"/>
+    <use xlink:href="#bolt" stroke-width="28" fill="white"/>
+  </g>
+  <use xlink:href="#title" stroke="#17294a" stroke-width="38" y="2"/>
+  <circle cx="464" cy="114" r="10" fill="white"/>
+  <use xlink:href="#grid" stroke="url(#sky)" stroke-width="23"/>
+  <use xlink:href="#gt" stroke="url(#sun)" stroke-width="23"/>
+  <use xlink:href="#web" stroke="#17294a" stroke-width="20"/>
+  <use xlink:href="#web" stroke="url(#sky)" stroke-width="9"/>
+  <use xlink:href="#nodes" stroke="#17294a" stroke-width="39"/>
+  <use xlink:href="#nodes" stroke="url(#mint)" stroke-width="26"/>
+  <use xlink:href="#bolt" stroke="#17294a" stroke-width="10" fill="url(#sun)"/>
+  <path d="M102 34 74 88 M37 60q1-4 5-4 M147 63q1-4 5-4 M37 129q1-4 5-4 M147 127q1-4 5-4 M209 74 Q222 45 256 47 M550 74 Q563 45 597 47 M650 48h27 M388 46l2-2 M491 50v13 M443 90q7-7 17-7" stroke="white" opacity=".78" stroke-width="4.5"/>
+</svg>
